@@ -58,6 +58,8 @@ ICONS = {
     "pulse": '<path d="M2.5 12.5h4.5l2.2-5.5 4.6 11 2.4-5.5h5.3"/>',
     "tag": '<path d="M3.5 12.6V4.5a1 1 0 0 1 1-1h8.1l8 8-9 9z"/><circle cx="8.2" cy="8.2" r="1.5"/>',
     "report": '<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/>',
+    "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/>',
+    "gauge": '<path d="M4.6 17.5a9 9 0 1 1 14.8 0"/><path d="M12 13.5l4-5"/><circle cx="12" cy="13.5" r="1.4"/><path d="M6.5 12.5h.01M8.7 8.6h.01M17.5 12.5h.01"/>',
     "pause": '<circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/>',
     "apple": '<path d="M15.5 3.5c-1.2.1-2.6.9-3.2 2-.5.9-.7 1.9-.6 2.8 1.3.1 2.6-.7 3.3-1.8.5-.9.7-2 .5-3z"/><path d="M12 8.8c-1-.6-2.4-1-3.6-.8C6.2 8.4 4.8 10.5 5 13.4c.2 3.3 2.3 7 4.4 7.1.9 0 1.6-.5 2.6-.5s1.7.5 2.6.5c2.1-.1 4-3.6 4.4-6-1.9-.8-2.9-2.6-2.6-4.6.2-1 .8-1.9 1.6-2.4-1.7-1.5-4.1-1.3-6 .3z"/>',
 }
@@ -310,7 +312,7 @@ CARDS = [
          pillc=GREEN, icon="cube", g=("#F5C451", "#F07B3F"),
          desc="Decision engine and operating layer for selling on Indian marketplaces, from "
               "landed-cost economics and compliance to listings, orders and measured profit.",
-         langs=[("Python", "#3572A5"), ("React", "#61DAFB")], stat="1,029 tests passing",
+         langs=[("Python", "#3572A5"), ("React", "#61DAFB")], stat="1,105 tests passing",
          link=True),
     dict(file="proj-technical-analysis-agent.svg", name="technical-analysis-agent", pill="Public",
          pillc=GREEN, icon="candles", g=("#38C8F0", "#2F6BFF"),
@@ -323,6 +325,18 @@ CARDS = [
               "updates, names the cause, applies the approved fix and proves it landed.",
          langs=[("PowerShell", "#5391FE")], stat="600+ machines · 99% success",
          link=True),
+    dict(file="proj-it-atlas.svg", name="IT Atlas", pill="Public",
+         pillc=GREEN, icon="globe", g=("#5B8CFF", "#6257E8"),
+         desc="One linked map of IT, from first help desk ticket to senior sysadmin: safe "
+              "first checks, alert playbooks and reading paths. Works offline in Obsidian.",
+         langs=[("Obsidian", "#8E78F5"), ("HTML", "#E34C26")], stat="721 linked pages",
+         link=True),
+    dict(file="proj-city-home.svg", name="City Home", pill="In development",
+         pillc=AMBER, icon="gauge", g=("#7FD8FF", "#7A1F3D"),
+         desc="Custom launcher for an Android car stereo: start-up film, a light line that "
+              "fills with speed, and big driving-friendly controls. Built for 2 GB of RAM.",
+         langs=[("Java", "#B07219"), ("Android", "#3DDC84")], stat="Version 5.4",
+         stat_plain=True),
 ]
 
 
@@ -489,7 +503,7 @@ REPOS = [
     dict(out="repo-ecom-autopilot.svg", name="ecom-autopilot", icon="cube", g=("#F5C451", "#F07B3F"),
          tag=["Decision engine and operating layer", "for Indian marketplace selling"],
          chips=["Python", "FastAPI", "React", "Vite", "Event sourcing"],
-         stat="1,029 tests passing · ruff clean",
+         stat="1,105 tests passing · ruff clean",
          flow_title="From idea to measured profit",
          flow=[["Landed cost", "3-scenario economics", "Compliance"], ["Human approval"],
                ["Listings", "Inventory", "Orders"], ["Settlement → profit feedback"]]),
