@@ -306,7 +306,7 @@ CARDS = [
          pillc=GREEN, icon="compass", g=("#A78BFA", "#4F6BFF"),
          desc="Decision-first paper-trading terminal for Indian equities: specialist agents, "
               "a chief decision agent, risk engine and approval-gated execution.",
-         langs=[("Python", "#3572A5"), ("TypeScript", "#3178C6")], stat="1,320 tests passing",
+         langs=[("Python", "#3572A5"), ("TypeScript", "#3178C6")], stat="1,838 tests passing",
          link=True),
     dict(file="proj-ecom-autopilot.svg", name="ecom-autopilot", pill="Public",
          pillc=GREEN, icon="cube", g=("#F5C451", "#F07B3F"),
@@ -496,7 +496,7 @@ REPOS = [
     dict(out="repo-meridian.svg", name="meridian", icon="compass", g=("#A78BFA", "#4F6BFF"),
          tag=["Decision-first paper-trading terminal", "for Indian equities (NSE)"],
          chips=["FastAPI", "React", "TypeScript", "pandas", "Pydantic"],
-         stat="1,293 backend + 27 frontend tests passing",
+         stat="1,803 backend + 35 frontend tests passing",
          flow_title="How a trade happens",
          flow=[["Technical", "News", "Strategy", "Scanner", "Risk"],
                ["Chief Decision Agent"], ["Your approval"], ["Paper broker + journal"]]),
