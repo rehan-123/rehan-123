@@ -13,35 +13,35 @@ I turn repeat NOC work into tools with PowerShell, Microsoft Graph and Python, a
 I wrote these for day-to-day operations. The code is private.
 
 <table>
-<tr><td><b>SpanningAuditor</b></td><td>Read-only audit of Spanning backup coverage across 200+ Microsoft 365 tenants</td></tr>
-<tr><td><b>EWSHardcore</b></td><td>Finds and fixes Exchange Web Services use across the tenant fleet</td></tr>
-<tr><td><b>SBHIT</b></td><td>Investigates SharePoint backup health through the Graph delta API, on 3M+ items and 2.1 TB</td></tr>
-<tr><td><b>FSLogix toolkit</b></td><td>Read-only profile health checks and forensics for RDS session hosts</td></tr>
-<tr><td><b>NocCheck</b></td><td>First checks for disk space, Auvik polling and backup alerts, with a ticket-ready note. In testing</td></tr>
-<tr><td><b>Storage and crash toolkits</b></td><td>Collect evidence on Hyper-V disk errors, predictive drive failures and recurring blue screens</td></tr>
-<tr><td><b>DeviceDiag</b></td><td>Finds leftover MDM, Autopilot and RMM on endpoints, plus hardware and licensing state</td></tr>
+<tr><td width="23%"><b>SpanningAuditor</b></td><td>Read-only audit of Spanning backup coverage across 200+ Microsoft 365 tenants&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;</td></tr>
+<tr><td width="23%"><b>EWSHardcore</b></td><td>Finds and fixes Exchange Web Services use across the tenant fleet</td></tr>
+<tr><td width="23%"><b>SBHIT</b></td><td>Investigates SharePoint backup health through the Graph delta API, on 3M+ items and 2.1 TB</td></tr>
+<tr><td width="23%"><b>FSLogix toolkit</b></td><td>Read-only profile health checks and forensics for RDS session hosts</td></tr>
+<tr><td width="23%"><b>NocCheck</b></td><td>First checks for disk space, Auvik polling and backup alerts, with a ticket-ready note. In testing</td></tr>
+<tr><td width="23%"><b>Storage and crash toolkits</b></td><td>Collect evidence on Hyper-V disk errors, predictive drive failures and recurring blue screens</td></tr>
+<tr><td width="23%"><b>DeviceDiag</b></td><td>Finds leftover MDM, Autopilot and RMM on endpoints, plus hardware and licensing state</td></tr>
 </table>
 
 ## What I work with
 
 <table>
-<tr><td><b>Identity</b></td><td>Active Directory, Entra ID, Group Policy, AD CS, Kerberos and NTLM, DNS and DHCP</td></tr>
-<tr><td><b>Microsoft 365</b></td><td>Exchange Online, SharePoint, Intune, Graph API</td></tr>
-<tr><td><b>Servers</b></td><td>Windows Server, VMware, Hyper-V clusters, RDS, FSLogix</td></tr>
-<tr><td><b>Backup and recovery</b></td><td>Veeam, Spanning, Acronis, Unitrends, ShadowProtect SPX, Datto, AWS Backup</td></tr>
-<tr><td><b>Endpoints and RMM</b></td><td>Kaseya VSA, ConnectWise Automate, ScreenConnect, IT Glue, Jamf Pro</td></tr>
-<tr><td><b>Network and security</b></td><td>FortiGate, SonicWall</td></tr>
-<tr><td><b>Code</b></td><td>PowerShell, Python, FastAPI, React, TypeScript, Docker, Git</td></tr>
+<tr><td width="23%"><b>Identity</b></td><td>Active Directory, Entra ID, Group Policy, AD CS, Kerberos and NTLM, DNS and DHCP&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;</td></tr>
+<tr><td width="23%"><b>Microsoft 365</b></td><td>Exchange Online, SharePoint, Intune, Graph API</td></tr>
+<tr><td width="23%"><b>Servers</b></td><td>Windows Server, VMware, Hyper-V clusters, RDS, FSLogix</td></tr>
+<tr><td width="23%"><b>Backup and recovery</b></td><td>Veeam, Spanning, Acronis, Unitrends, ShadowProtect SPX, Datto, AWS Backup</td></tr>
+<tr><td width="23%"><b>Endpoints and RMM</b></td><td>Kaseya VSA, ConnectWise Automate, ScreenConnect, IT Glue, Jamf Pro</td></tr>
+<tr><td width="23%"><b>Network and security</b></td><td>FortiGate, SonicWall</td></tr>
+<tr><td width="23%"><b>Code</b></td><td>PowerShell, Python, FastAPI, React, TypeScript, Docker, Git</td></tr>
 </table>
 
 ## Certifications
 
 <table>
-<tr><td><b>AZ-800, AZ-801</b></td><td>Microsoft Windows Server Hybrid Administrator exams: Core Infrastructure and Advanced Services</td></tr>
-<tr><td><b>MD-102</b></td><td>Microsoft Endpoint Administrator</td></tr>
-<tr><td><b>VMCE</b></td><td>Veeam Certified Engineer</td></tr>
-<tr><td><b>ConnectWise</b></td><td>Automate Certified Professional</td></tr>
-<tr><td><b>Jamf</b></td><td>Certified Associate</td></tr>
+<tr><td width="23%"><b>AZ-800, AZ-801</b></td><td>Microsoft Windows Server Hybrid Administrator exams: Core Infrastructure and Advanced Services&ensp;&ensp;&ensp;&ensp;&ensp;&ensp;</td></tr>
+<tr><td width="23%"><b>MD-102</b></td><td>Microsoft Endpoint Administrator</td></tr>
+<tr><td width="23%"><b>VMCE</b></td><td>Veeam Certified Engineer</td></tr>
+<tr><td width="23%"><b>ConnectWise</b></td><td>Automate Certified Professional</td></tr>
+<tr><td width="23%"><b>Jamf</b></td><td>Certified Associate</td></tr>
 </table>
 
 ## Recently shipped
