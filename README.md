@@ -12,15 +12,13 @@ I turn repeat NOC work into tools with PowerShell, Microsoft Graph and Python, a
 
 I wrote these for day-to-day operations. The code is private.
 
-<table>
-<tr><td><b>SpanningAuditor</b></td><td>Read-only audit of Spanning backup coverage across 200+ Microsoft 365 tenants</td></tr>
-<tr><td><b>EWSHardcore</b></td><td>Finds and fixes Exchange Web Services use across the tenant fleet</td></tr>
-<tr><td><b>SBHIT</b></td><td>Investigates SharePoint backup health through the Graph delta API, on 3M+ items and 2.1 TB</td></tr>
-<tr><td><b>FSLogix toolkit</b></td><td>Read-only profile health checks and forensics for RDS session hosts</td></tr>
-<tr><td><b>NocCheck</b></td><td>First checks for disk space, Auvik polling and backup alerts, with a ticket-ready note. In testing</td></tr>
-<tr><td><b>Storage and crash toolkits</b></td><td>Collect evidence on Hyper-V disk errors, predictive drive failures and recurring blue screens</td></tr>
-<tr><td><b>DeviceDiag</b></td><td>Finds leftover MDM, Autopilot and RMM on endpoints, plus hardware and licensing state</td></tr>
-</table>
+- **SpanningAuditor:** read-only audit of Spanning backup coverage across 200+ Microsoft 365 tenants
+- **EWSHardcore:** finds and fixes Exchange Web Services use across the tenant fleet
+- **SBHIT:** investigates SharePoint backup health through the Graph delta API, on 3M+ items and 2.1 TB
+- **FSLogix toolkit:** read-only profile health checks and forensics for RDS session hosts
+- **NocCheck:** first checks for disk space, Auvik polling and backup alerts, with a ticket-ready note. In testing
+- **Storage and crash toolkits:** collect evidence on Hyper-V disk errors, predictive drive failures and recurring blue screens
+- **DeviceDiag:** finds leftover MDM, Autopilot and RMM on endpoints, plus hardware and licensing state
 
 ## What I work with
 
